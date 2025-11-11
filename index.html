@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Danses classiques de l’Inde — Projet M291</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="wrap" id="app">
+    <header>
+      <div class="logo">
+        <i class="fa-solid fa-person-dancing"></i>
+        <div>
+          <h1>Danses classiques de l’Inde</h1>
+          <div class="muted">JSON + AJAX (fetch) + CSS Grid + animations</div>
+        </div>
+      </div>
+      <button id="toggleTheme" class="btn" type="button" aria-pressed="false">
+        <i class="fa-solid fa-circle-half-stroke"></i> Thème
+      </button>
+    </header>
+
+    <label for="selectDanse">Choisissez une danse :</label>
+    <select id="selectDanse" aria-label="Choisir une danse"></select>
+
+    <article class="card" aria-live="polite">
+      <div id="figure" class="figure"></div>
+      <div id="details"></div>
+    </article>
+
+    <p class="notice">
+      Les données sont chargées avec <code>fetch('dances.json')</code>.<br>
+      Si tu ouvres le fichier en double-clic, le navigateur bloque <em>fetch</em>. 
+      Utilise un mini-serveur (ex. <code>python3 -m http.server 8000</code>) puis ouvre 
+      <code>http://localhost:8000</code>.
+    </p>
+  </div>
+
+  <script src="./script.js" type="module"></script>
+</body>
+</html>

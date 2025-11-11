@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bharatanatyam",
+    "nom": "Bharatanatyam",
+    "region": "Sud de l’Inde (Tamil Nadu)",
+    "origine": "Temples hindous et danse dévotionnelle dédiée à Shiva (Nataraja).",
+    "costume": "Sari coloré en éventail, bijoux en or, maquillage accentué.",
+    "instruments": ["Mridangam", "Veena", "Nadaswaram"],
+    "temps": "Tala adavus (rythmes complexes)",
+    "couleur": "#f06292",
+    "image": "./Bharatanatyam.jpeg",
+    "description": "Danse féminine d’expression (abhinaya) alternant grâce et puissance. Gestes symboliques (mudras) racontent les épopées hindoues."
+  },
+  {
+    "id": "kathak",
+    "nom": "Kathak",
+    "region": "Nord de l’Inde (Uttar Pradesh, Rajasthan)",
+    "origine": "Conteurs (kathakar) des cours mogholes.",
+    "costume": "Anarkali/Churidar, dupatta, ghungroo (clochettes).",
+    "instruments": ["Tabla", "Sarangi", "Harmonium"],
+    "temps": "Teentaal (16 temps), footwork rapide",
+    "couleur": "#64b5f6",
+    "image": "./Kathak.jpeg",
+    "description": "Tours rapides (chakkars), pirouettes, précision du tatkaar (frappes) et expressivité du visage. Style fluide et virtuose."
+  },
+  {
+    "id": "odissi",
+    "nom": "Odissi",
+    "region": "Est de l’Inde (Odisha)",
+    "origine": "Temples de Jagannath à Puri, redécouverte au XXe siècle.",
+    "costume": "Sari en soie Ikat, ceinture argentée, bijoux traditionnels.",
+    "instruments": ["Mardala", "Flûte", "Violon"],
+    "temps": "Raga mélodieux, tala lent et ondoyant",
+    "couleur": "#81c784",
+    "image": "./odissi.jpeg",
+    "description": "Danse sensuelle et sculpturale, marquée par les postures tribhangi (trois courbes) et une grâce méditative."
+  }
+]
