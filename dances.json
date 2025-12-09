@@ -3,36 +3,50 @@
     "id": "bharatanatyam",
     "nom": "Bharatanatyam",
     "region": "Sud de l’Inde (Tamil Nadu)",
-    "origine": "Temples hindous et danse dévotionnelle dédiée à Shiva (Nataraja).",
-    "costume": "Sari coloré en éventail, bijoux en or, maquillage accentué.",
+    "origine": "Danse née dans les temples hindous, utilisée comme offrande dévotionnelle à Shiva sous la forme de Nataraja.",
+    "costume": "Sari coloré en éventail, bijoux en or, maquillage accentué sur les yeux et les mains.",
     "instruments": ["Mridangam", "Veena", "Nadaswaram"],
-    "temps": "Tala adavus (rythmes complexes)",
+    "temps": "Tala complexes et précis, avec de nombreux adavus (pas codifiés).",
     "couleur": "#f06292",
     "image": "./Bharatanatyam.jpeg",
-    "description": "Danse féminine d’expression (abhinaya) alternant grâce et puissance. Gestes symboliques (mudras) racontent les épopées hindoues."
+
+    "audio": "./ma_musique_bharatanatyam.mp3",
+    "titreAudio": "Musique tamoule pour Bharatanatyam",
+
+    "description": "Le Bharatanatyam est une danse très expressive qui alterne postures sculpturales, frappes de pieds et narrations symboliques (abhinaya). Les mudras, gestes des mains, racontent des épisodes des épopées hindoues comme le Ramayana ou le Mahabharata."
   },
+
   {
     "id": "kathak",
     "nom": "Kathak",
     "region": "Nord de l’Inde (Uttar Pradesh, Rajasthan)",
-    "origine": "Conteurs (kathakar) des cours mogholes.",
-    "costume": "Anarkali/Churidar, dupatta, ghungroo (clochettes).",
-    "instruments": ["Tabla", "Sarangi", "Harmonium"],
-    "temps": "Teentaal (16 temps), footwork rapide",
-    "couleur": "#64b5f6",
+    "origine": "À l’origine, les conteurs itinérants (kathakas) qui narraient les histoires des dieux dans les temples, puis la danse s’est développée dans les cours mogholes.",
+    "costume": "Longue robe tournoyante (angrakha ou anarkali), pantalon ajusté, ceinture et foulard, grelots aux chevilles.",
+    "instruments": ["Tabla", "Harmonium", "Sarangi"],
+    "temps": "Cycles rythmiques rapides, nombreux spins (chakkars) parfaitement synchronisés avec le tabla.",
+    "couleur": "#42a5f5",
     "image": "./Kathak.jpeg",
-    "description": "Tours rapides (chakkars), pirouettes, précision du tatkaar (frappes) et expressivité du visage. Style fluide et virtuose."
+
+    "audio": "./ma_musique_kathak.mp3",
+    "titreAudio": "Musique nord-indienne traditionnelle pour Kathak",
+
+    "description": "Le Kathak se reconnaît à ses tours rapides, à la virtuosité rythmique des pieds et à son style élégant. La danse alterne passages narratifs, jeux de regards subtils et démonstrations rythmiques très précises, souvent improvisées sur le tal du tabla."
   },
+
   {
     "id": "odissi",
     "nom": "Odissi",
     "region": "Est de l’Inde (Odisha)",
-    "origine": "Temples de Jagannath à Puri, redécouverte au XXe siècle.",
-    "costume": "Sari en soie Ikat, ceinture argentée, bijoux traditionnels.",
+    "origine": "Danse des devadasis dans les temples de Jagannath à Puri, redécouverte et reconstruite au XXe siècle.",
+    "costume": "Sari en soie Ikat drapé de façon spécifique, ceinture argentée, bijoux traditionnels et coiffes blanches.",
     "instruments": ["Mardala", "Flûte", "Violon"],
-    "temps": "Raga mélodieux, tala lent et ondoyant",
+    "temps": "Ragas mélodieux accompagnés d’un tala plutôt lent et ondoyant.",
     "couleur": "#81c784",
     "image": "./odissi.jpeg",
-    "description": "Danse sensuelle et sculpturale, marquée par les postures tribhangi (trois courbes) et une grâce méditative."
+
+    "audio": "./Vishwaroopam - .mp3",
+    "titreAudio": "Musique classique d’Odisha pour Odissi",
+
+    "description": "L’Odissi se distingue par ses lignes courbes, ses postures tribhangi (trois courbes du corps) et une grâce presque méditative. Les mouvements sont à la fois fluides et très ancrés, et la danse met en valeur la douceur du regard et la précision des sculptures des temples d’Odisha."
   }
 ]

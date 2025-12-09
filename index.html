@@ -4,36 +4,102 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Danses classiques de l’Inde — Projet M291</title>
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Icônes Font Awesome -->
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- Feuille de style -->
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-  <div class="wrap" id="app">
+
+  <!-- 🧡 PAGE D’ACCUEIL -->
+  <section id="welcome" class="welcome">
+    <div class="welcome-text">
+      <h1>Découvre les danses classiques de l’Inde</h1>
+      <p>
+        Un voyage visuel et musical à travers quelques-unes des grandes danses
+        traditionnelles de l’Inde : Bharatanatyam, Kathak, Odissi…
+      </p>
+      <p class="welcome-secondary">
+        Clique sur le bouton ci-dessous pour choisir une danse, voir les
+        costumes, l’origine, les instruments… et écouter sa musique.
+      </p>
+
+      <button id="enterSite" type="button" class="welcome-button">
+        <i class="fa-solid fa-play"></i>
+        <span>Découvrir les danses</span>
+      </button>
+    </div>
+
+    <div class="welcome-visual">
+      <div class="welcome-orbit">
+        <i class="fa-solid fa-person-dancing main"></i>
+        <i class="fa-solid fa-drum drum"></i>
+        <i class="fa-solid fa-music music"></i>
+        <i class="fa-solid fa-location-dot map"></i>
+      </div>
+      <p class="welcome-tagline">
+        Danse, rythme, histoire &amp; culture en quelques clics.
+      </p>
+    </div>
+  </section>
+
+  <!-- 🌟 APPLICATION PRINCIPALE (cachée au début) -->
+  <div class="wrap" id="app" hidden>
     <header>
       <div class="logo">
         <i class="fa-solid fa-person-dancing"></i>
         <div>
           <h1>Danses classiques de l’Inde</h1>
-          <div class="muted">JSON + AJAX (fetch) + CSS Grid + animations</div>
+          <p>Exploration interactive de quelques grandes danses classiques indiennes.</p>
         </div>
       </div>
-      <button id="toggleTheme" class="btn" type="button" aria-pressed="false">
-        <i class="fa-solid fa-circle-half-stroke"></i> Thème
-      </button>
+
+      <div class="controls">
+        <button id="toggleTheme" type="button" aria-pressed="false">
+          <i class="fa-regular fa-sun"></i>
+          <span>Thème clair</span>
+        </button>
+
+        <label class="select-wrapper">
+          <span class="label">Choisis une danse</span>
+          <select id="selectDanse" aria-label="Choisir une danse classique indienne">
+            <!-- options générées par script.js -->
+          </select>
+        </label>
+      </div>
     </header>
 
-    <label for="selectDanse">Choisissez une danse :</label>
-    <select id="selectDanse" aria-label="Choisir une danse"></select>
-
     <article class="card" aria-live="polite">
-      <div id="figure" class="figure"></div>
-      <div id="details"></div>
+      <figure id="figure" class="enter">
+        <!-- image et légende injectées par script.js -->
+      </figure>
+      <div id="details" class="enter">
+        <!-- texte injecté par script.js -->
+      </div>
     </article>
+
+    <!-- 🎵 Panneau audio -->
+    <section class="audio-panel" aria-label="Musique de la danse sélectionnée">
+      <button id="playPause" type="button" disabled>
+        <i class="fa-solid fa-play"></i>
+        <span>Lire la musique</span>
+      </button>
+      <div class="audio-info">
+        <p id="audioTitle">Choisis une danse pour écouter sa musique.</p>
+      </div>
+      <audio id="audio" preload="auto"></audio>
+    </section>
 
     <p class="notice">
       Les données sont chargées avec <code>fetch('dances.json')</code>.<br>
-      Si tu ouvres le fichier en double-clic, le navigateur bloque <em>fetch</em>. 
-      Utilise un mini-serveur (ex. <code>python3 -m http.server 8000</code>) puis ouvre 
+      Si tu ouvres le fichier en double-clic, le navigateur bloque <em>fetch</em>.<br>
+      Utilise un mini-serveur (par ex. :
+      <code>python3 -m http.server 8000</code>) puis ouvre
       <code>http://localhost:8000</code>.
     </p>
   </div>
